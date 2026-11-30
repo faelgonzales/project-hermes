@@ -16,4 +16,5 @@ Registro das mudanças do Projeto Hermes.
 - Criação das pastas `src/`, `testes/`, `exemplos/` e `assets/`.
 - Licença proprietária (todos os direitos reservados) definida no arquivo `LICENSE`.
 - README atualizado: seções de contribuição, licença e estrutura do projeto.
+- RFC-0002: Ambiente de Execução e Tecnologias Iniciais (aprovada). Define execução no navegador, modelo de IA local e a regra de que nenhuma etapa do pipeline pode ser exibida como concluída sem ter sido executada.
 - Correção de organização: `CHANGELOG.md` movido para a raiz; arquivo `GUIA_DO_DESENVOLVEDOR.md` com nome corrigido.
