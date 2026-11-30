@@ -50,6 +50,7 @@ Registro das decisões arquiteturais tomadas durante o desenvolvimento.
 Documentos atuais:
 
 - RFC-0001 — Idioma Oficial da Documentação
+- RFC-0002 — Ambiente de Execução e Tecnologias Iniciais
 
 ---
 
