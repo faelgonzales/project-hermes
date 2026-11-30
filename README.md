@@ -82,19 +82,26 @@ projeto-hermes/
 ├── docs/
 ├── src/
 ├── testes/
-└── exemplos/
+├── exemplos/
+├── assets/
+├── CHANGELOG.md
+└── LICENSE
 ```
 
 ---
 
 ## 🤝 Contribuição
 
-Neste momento o projeto encontra-se em desenvolvimento privado.
+O código e a documentação deste repositório podem ser lidos publicamente, mas o desenvolvimento é conduzido exclusivamente pelo autor.
 
-No futuro serão disponibilizadas informações sobre como contribuir.
+Sugestões de melhoria podem ser enviadas por *pull request*. Nenhuma contribuição é incorporada sem a revisão e a aprovação do autor.
+
+Ao enviar uma contribuição, a pessoa concorda com os termos descritos no arquivo [LICENSE](LICENSE).
 
 ---
 
 ## 📜 Licença
 
-A definir.
+Copyright (c) 2026 Rafael Gonzales Miron Rocha. Todos os direitos reservados.
+
+Este projeto não é de código aberto: nenhuma permissão de uso, modificação ou distribuição é concedida sem autorização prévia e por escrito do autor. Consulte o arquivo [LICENSE](LICENSE).
