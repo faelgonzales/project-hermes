@@ -4,6 +4,13 @@ Registro das mudanças do Projeto Hermes.
 
 ---
 
+## v0.2.0 (em andamento)
+
+- HTS-002: Módulo de Análise de ROM (rascunho para revisão).
+- ROADMAP preenchido com as versões previstas.
+
+---
+
 ## v0.1.0
 
 - Estrutura inicial do projeto.
