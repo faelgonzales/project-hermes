@@ -11,7 +11,7 @@ Registro das mudanças do Projeto Hermes.
 - Módulo de análise de ROM implementado em `src/modules/rom-analysis/`, com 22 testes automatizados em ROMs sintéticas.
 - Base do projeto criada com Vite, React e TypeScript.
 - Página de teste do módulo de análise: recebe uma ROM no navegador e mostra o relatório, com as etapas ainda não implementadas marcadas como tal.
-- Primeira validação do módulo com uma ROM real (Brain Lord, USA): mapeamento, título, região e checksum conferidos, inclusive a regra de espelhamento para 1,5 MB. A validação com mais ROMs continua pendente.
+- Validação do módulo com 3 ROMs reais, todas HiROM (Brain Lord, Super Bomberman 3 e UMK3 em `.smc` com cabeçalho de cópia): mapeamento, título, região e checksum conferidos, inclusive a regra de espelhamento para 1,5 MB. Ainda falta testar uma LoROM real e uma ROM de tamanho em potência de dois sem modificação.
 
 ---
 

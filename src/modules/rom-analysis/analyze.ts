@@ -141,7 +141,7 @@ export function analyzeRomBytes(fileName: string, input: Uint8Array): RomReport 
   } else {
     status = "inconsistent";
     warnings.push(
-      `O checksum calculado (${hex16(calc.value)}) difere do gravado no cabeçalho (${hex16(storedChecksum)}).`,
+      `O checksum calculado (${hex16(calc.value)}) difere do gravado no cabeçalho (${hex16(storedChecksum)}). Isso é comum em ROMs modificadas (traduções e hacks), cujo checksum não foi atualizado.`,
     );
   }
 
