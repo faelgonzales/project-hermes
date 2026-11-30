@@ -34,6 +34,7 @@ Documentos atuais:
 
 - HTS-000 — Especificação Geral do Projeto Hermes
 - HTS-001 — Arquitetura Geral (Em desenvolvimento)
+- HTS-002 — Módulo de Análise de ROM (Rascunho para revisão)
 
 ---
 
