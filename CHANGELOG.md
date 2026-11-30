@@ -10,6 +10,7 @@ Registro das mudanças do Projeto Hermes.
 - ROADMAP preenchido com as versões previstas.
 - Módulo de análise de ROM implementado em `src/modules/rom-analysis/`, com 22 testes automatizados em ROMs sintéticas. Ainda não validado com ROMs reais.
 - Base do projeto criada com Vite, React e TypeScript.
+- Página de teste do módulo de análise: recebe uma ROM no navegador e mostra o relatório, com as etapas ainda não implementadas marcadas como tal.
 
 ---
 

@@ -93,7 +93,9 @@ export function analyzeRomBytes(fileName: string, input: Uint8Array): RomReport 
   evidence.push(
     `Cabeçalho escolhido na posição 0x${off.toString(16).toUpperCase()} (${candidate.mapping}), pontuação ${score}.`,
   );
-  for (const reason of reasons) evidence.push(`• ${reason}`);
+  for (const reason of reasons) {
+    evidence.push(reason.charAt(0).toUpperCase() + reason.slice(1));
+  }
 
   const storedChecksum = readU16(data, off + 0x1e);
   const storedComplement = readU16(data, off + 0x1c);
