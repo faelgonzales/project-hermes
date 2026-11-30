@@ -14,4 +14,6 @@ Registro das mudanças do Projeto Hermes.
 - MAPA da documentação.
 - Ideias futuras registradas em `docs/pesquisa/IDEIAS.md`.
 - Criação das pastas `src/`, `testes/`, `exemplos/` e `assets/`.
+- Licença proprietária (todos os direitos reservados) definida no arquivo `LICENSE`.
+- README atualizado: seções de contribuição, licença e estrutura do projeto.
 - Correção de organização: `CHANGELOG.md` movido para a raiz; arquivo `GUIA_DO_DESENVOLVEDOR.md` com nome corrigido.
