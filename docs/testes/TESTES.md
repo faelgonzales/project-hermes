@@ -47,17 +47,46 @@ As ROMs sintéticas são geradas por código (`testes/rom-analysis/helpers.ts`),
 
 Para confirmar que os testes pegam erros, o código foi quebrado de propósito em três pontos (constante do checksum, byte de modo de mapeamento e limite de tamanho). Em cada caso ao menos um teste falhou, e um deles só passou a falhar depois de acrescentado o caso "HiROM com checksum quebrado".
 
+## Validação com ROMs reais
+
+Resultados informados pelo autor, a partir da página de teste, com ROMs de cartuchos que ele possui. Nenhuma ROM é guardada no repositório.
+
+### 1. Brain Lord (USA) — 30/11/2026
+
+| Campo | Resultado |
+|---|---|
+| Entrada | ZIP com um arquivo `.sfc` |
+| Tamanho | 1.572.864 bytes (1,5 MB), sem cabeçalho de cópia |
+| Mapeamento | HiROM, cabeçalho em 0xFFC0, confiança alta (pontuação 21) |
+| Modo de mapeamento | 0x31 (HiROM com FastROM) |
+| Título | BRAIN LORD |
+| Região | América do Norte |
+| Código da empresa | B4 |
+| Tamanho declarado | 2.048 KB |
+| Checksum gravado | 0xA16A |
+| Checksum calculado | 0xA16A |
+| Situação | Válido |
+
+O que isso confirmou:
+
+- Leitura de ZIP, mapeamento HiROM, título e região em uma ROM real.
+- A regra de espelhamento do checksum para o tamanho de 1 MB + 512 KB: o valor calculado pelo módulo igualou o que o fabricante gravou no cartucho (a chance de coincidência é de 1 em 65.536).
+- O complemento gravado combina com o checksum (0xA16A e 0x5E95 somam 0xFFFF).
+
+Limite desta validação: é **uma** ROM, de um único tamanho.
+
 ## O que AINDA NÃO foi validado
 
-Os critérios do HTS-002 pedem validação com ROMs reais. Isto ainda não foi feito:
+Os critérios do HTS-002 pedem validação com um conjunto de ROMs reais. Já existe uma (Brain Lord). Falta:
 
-- Reconhecimento do mapeamento em ROMs reais de SNES.
-- Checksum comparado com um programa de referência independente.
-- Regra de espelhamento do checksum para tamanhos que não são potência de dois. Foi implementada, mas nunca conferida com uma ROM real.
+- Mais ROMs de tamanhos e mapeamentos diferentes (LoROM, ExHiROM, ExLoROM).
+- ROMs com tamanho em potência de dois (1 MB, 2 MB, 4 MB), para confirmar a soma direta.
+- Outros tamanhos que usam espelhamento (por exemplo 3 MB ou 1,25 MB).
+- ROM com cabeçalho de cópia real (`.smc`).
 - Título de jogos japoneses reais.
-- Mapeamento ExLoROM (não há caso de teste).
+- Tamanhos sem regra implementada (por exemplo 1,75 MB), que continuam como "não verificado".
 
-Até essa validação, o módulo não deve ser considerado concluído.
+Até essa validação, o módulo não deve ser considerado concluído. Uma única ROM não basta para isso.
 
 ---
 

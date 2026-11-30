@@ -130,7 +130,7 @@ export function analyzeRomBytes(fileName: string, input: Uint8Array): RomReport 
     }
     if (calc.mirrored) {
       warnings.push(
-        "Foi usada a regra de espelhamento para tamanho que não é potência de dois; essa regra ainda não foi validada com uma ROM real.",
+        "Foi usada a regra de espelhamento para tamanho que não é potência de dois; até agora essa regra foi conferida com uma única ROM real (1,5 MB).",
       );
     }
   } else if (calc.mirrored) {

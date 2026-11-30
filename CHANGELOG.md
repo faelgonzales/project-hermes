@@ -8,9 +8,10 @@ Registro das mudanças do Projeto Hermes.
 
 - HTS-002: Módulo de Análise de ROM (aprovado).
 - ROADMAP preenchido com as versões previstas.
-- Módulo de análise de ROM implementado em `src/modules/rom-analysis/`, com 22 testes automatizados em ROMs sintéticas. Ainda não validado com ROMs reais.
+- Módulo de análise de ROM implementado em `src/modules/rom-analysis/`, com 22 testes automatizados em ROMs sintéticas.
 - Base do projeto criada com Vite, React e TypeScript.
 - Página de teste do módulo de análise: recebe uma ROM no navegador e mostra o relatório, com as etapas ainda não implementadas marcadas como tal.
+- Primeira validação do módulo com uma ROM real (Brain Lord, USA): mapeamento, título, região e checksum conferidos, inclusive a regra de espelhamento para 1,5 MB. A validação com mais ROMs continua pendente.
 
 ---
 
