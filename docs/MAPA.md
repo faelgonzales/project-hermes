@@ -101,6 +101,28 @@ Registro das decisões finais aprovadas para o Projeto Hermes.
 
 ---
 
+## 🧭 Guia do Desenvolvedor
+
+Local:
+
+docs/GUIA_DO_DESENVOLVEDOR.md
+
+Conteúdo:
+
+Regras oficiais para qualquer pessoa ou Inteligência Artificial que participe do desenvolvimento do Projeto Hermes.
+
+---
+
+## 📁 Arquivos na raiz do repositório
+
+- README.md — apresentação do projeto.
+- CHANGELOG.md — registro das mudanças por versão.
+- LICENSE — licença do projeto (a definir; deve ficar na raiz).
+
+Pastas de código e apoio: src/, testes/, exemplos/ e assets/.
+
+---
+
 # Organização
 
 Todo novo documento criado deverá ser armazenado em sua respectiva categoria.
